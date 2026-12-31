@@ -1,19 +1,19 @@
-# Hi, I'm Vishesh Goyal 👋
+# Hi, I'm Vishesh Goyal
 
-**B.S. Electrical Engineering, Purdue University (Expected May 2029)**  
-**3.70 GPA (Fall 2026 Semester Honors) · 68 Earned Credits · U.S. Citizen**
+**Purdue University — B.S. Electrical Engineering** *(Expected May 2029 · 68 Credits, Accelerated 3-Year Track)*
+**3.70 GPA** (Fall 2026 Semester Honors) · **Purdue Formula SAE Electric (PF26)** · **U.S. Citizen**
 
-I build hands-on electrical, embedded, and electromechanical systems end-to-end — from low-voltage EV wiring harnesses and hardware-latched safety circuits on **Purdue Formula SAE Electric** to calibrated microcontroller telemetry, closed-loop PID robotics, and full-stack software tooling.
+I design, wire, and debug real hardware — from low-voltage EV chassis harnesses and KiCad/ngspice safety circuits to Raspberry Pi closed-loop robotics, precision analog front-ends, reverse-engineered IoT telemetry, and production client PWAs.
+**Targeting Summer 2027 Hardware, Embedded Systems & Industrial Controls Internships.**
 
-🌐 **Portfolio:** [visheshgoyal-ee.github.io](https://visheshgoyal-ee.github.io/) &nbsp;|&nbsp; 💼 **LinkedIn:** [linkedin.com/in/vishesh-goyal-ee](https://www.linkedin.com/in/vishesh-goyal-ee/) &nbsp;|&nbsp; 📄 **Resume:** [PDF](https://visheshgoyal-ee.github.io/Vishesh_Goyal_Resume_EE.pdf) &nbsp;|&nbsp; ✉️ **Email:** [Goyal201@purdue.edu](mailto:Goyal201@purdue.edu)
+[Portfolio](https://visheshgoyal-ee.github.io/) · [1-Page Resume PDF](https://visheshgoyal-ee.github.io/Vishesh_Goyal_Resume_EE.pdf) · [6-Page Project Portfolio PDF](https://visheshgoyal-ee.github.io/Vishesh_Goyal_Project_Portfolio.pdf) · [LinkedIn](https://www.linkedin.com/in/vishesh-goyal-ee/) · [goyal201@purdue.edu](mailto:goyal201@purdue.edu)
 
 ---
 
 ### Core Technical Stack
-
-- **Embedded & Controls:** C, C++ (Arduino IDE), Python, Raspberry Pi, Raspberry Pi Pico (RP2040), Arduino, PID control, sensor fusion (IMU, accelerometer, encoders), SPI, ADC, PWM, USB Serial, calibration & data acquisition
-- **ECAD, Harness & MCAD:** KiCad 10 (schematics, PCB layout, DRC), ngspice (`.tran` simulation), Rapid Harness, Siemens NX, OnShape, AutoCAD, 3D printing / DFM
-- **Software & Systems:** Linux (Ubuntu), JavaScript, Progressive Web Apps (PWA), client-side OCR, Google Apps Script, Cloudflare Pages, MATLAB, R (RStudio), Git/GitHub
+- **Embedded & Controls:** Raspberry Pi & Pico (RP2040), Arduino (ATmega328P), C/C++ & Python firmware, Dual-PID control, IMU + quadrature encoder fusion, I²C, SPI, ADC, PWM, USB Serial, hardware-latched safety circuits
+- **ECAD, Harness & MCAD:** KiCad 10 (schematics, PCB layout, DRC), ngspice (`.tran` simulation), Rapid Harness, Siemens NX, Onshape, AutoCAD, 3D printing / DFM
+- **Lab & Software:** Multimeter, oscilloscope, soldering & rework, concentric wire crimping, continuity testing, Linux (Ubuntu), JavaScript/PWA, REST APIs, MATLAB, R, Git/GitHub
 
 ---
 
@@ -21,17 +21,15 @@ I build hands-on electrical, embedded, and electromechanical systems end-to-end 
 
 | Repository | Stack | Highlights |
 |---|---|---|
-| [**visheshgoyal-ee.github.io**](https://github.com/visheshgoyal-ee/visheshgoyal-ee.github.io) | HTML, CSS, JS, KiCad | Live engineering portfolio featuring Purdue FSAE Electric (PF26) harness & 5V SCR latching PCB, schematics, and videos |
-| [**ev-autonomous-robot**](https://github.com/visheshgoyal-ee/ev-autonomous-robot) | Arduino C++, Python, PID | Science Olympiad EV (**2nd Nationals**): ±5 mm stop accuracy, <12 s runs, 3 cm chassis clearing 5 cm cans, 25 cm calibration |
-| [**pico-temp-humidity-iot**](https://github.com/visheshgoyal-ee/pico-temp-humidity-iot) | RP2040, C++, Linux | Salvaged temp/humidity sensors on RPi Pico + LED room-light occupancy automation (`78–83 ms` ON vs `113–127 ms` dark) |
-| [**salinity-detector**](https://github.com/visheshgoyal-ee/salinity-detector) | Arduino C/C++, Analog | **2nd State** Detector Building: `Rev 1.3 → Rev 3.4` hardened front-end (PTC, Schottky, TVS, ferrite, op-amp, 32-bit-class ADC), nearest 10 ppm |
-| [**bungee-drop-calibration**](https://github.com/visheshgoyal-ee/bungee-drop-calibration) | R (RStudio) | **4th State** Bungee Drop: curve-fitting model across 5–10 m & 100–500 g (±1 cm accuracy), paracord + balsa flight rubber |
-| [**barcode-order-sheet-preview**](https://github.com/visheshgoyal-ee/barcode-order-sheet-preview) | JS, PWA, Apps Script | Live wholesale trade-show scanner (`15 min → 2 min` orders, 87 items, Code 128 + OCR, PDF PO, `$0/mo` hosting) |
+| [`visheshgoyal-ee.github.io`](https://github.com/visheshgoyal-ee/visheshgoyal-ee.github.io) | HTML, CSS, JS, KiCad | Live engineering portfolio covering Purdue FSAE Electric (PF26) LV harnesses, 5V SCR latch PCB, schematics, and telemetry |
+| [`ev-autonomous-robot`](https://github.com/visheshgoyal-ee/ev-autonomous-robot) | Raspberry Pi, Python, PID | **2nd Place SciOly Nationals:** 3 cm differential-drive micro-robot fusing I²C IMU + 4× dual quadrature encoders (`±5 mm` stop across `7–10 m`, `<12 s` runs) |
+| [`salinity-detector`](https://github.com/visheshgoyal-ee/salinity-detector) | Arduino C++, MCP6002, NAU7802 | **2nd Place State:** `Rev 1.3 → Rev 3.4` ratiometric analog front-end (`PTC`, `Schottky`, `TVS`, `ferrite`, `MCP6002` buffer, `15.9 Hz` RC LPF, Nuvoton `NAU7802` 24-bit ΔΣ I²C ADC at `10 SPS`), nearest `10 ppm` |
+| [`pico-temp-humidity-iot`](https://github.com/visheshgoyal-ee/pico-temp-humidity-iot) | RP2040, C++, Ubuntu Linux | Reverse-engineered LCD hygrometer tapped ratiometrically (`~5.55 s` RC-oscillator phases, `±0.5 °F / ±2.1 %RH` fit) + single-core reverse-biased LED light sensing + Fire HD 10 dashboard |
+| [`barcode-order-sheet-preview`](https://github.com/visheshgoyal-ee/barcode-order-sheet-preview) | JS, PWA, OCR, Apps Script | Commissioned offline-first trade-show PWA for **Montana Co Clothing** (`15 min → 2 min` orders, Code 128 + dynamic scan-to-add SKU cataloging, card OCR, 1-tap PDF POs, `$0/mo` stack) |
 
 ---
 
-### Hands-On Highlights
-- **Purdue Formula SAE Electric (PF26)** — Electrical Subteam: concentric-twisted low-voltage wiring harnesses (Rapid Harness), safety/shutdown circuit simulation (`ngspice .tran`), and `5V` SCR/MOSFET latching PCB (`KiCad 10`).
-- **Science Olympiad** — **2nd Nationals** Electric Vehicle · **2nd State** Experimental Design & Detector Building · **3rd State** Electric Vehicle · **4th State** Bungee Drop.
-- **FIRST Tech Challenge Robotics** — Lead Engineer (8-member team, 3 seasons, OnShape CAD → fabrication → competition testing).
-- **Currently Building:** 1U CubeSat 1-DOF reaction-wheel ADCS demo (ESP32-S3, BNO085, 2208 BLDC + SimpleFOC), bare-metal STM32 drivers, and 4-layer custom PCB bring-up.
+### Current Focus (Purdue University)
+- **Purdue Formula SAE Electric (PF26):** Concentric-twisted low-voltage chassis wiring harnesses (`Rapid Harness`) and standalone 5V SCR/2N7000 hardware-latched shutdown bench PCB (`KiCad 10`, `ngspice`).
+- **Purdue Solar Racing (PSR):** Modular 3D-printed soldering jigs for solar cell arrays with dogbone connectors (`Onshape` / `Siemens NX`).
+- **Spring 2027 Coursework:** `ECE 20001` (EE Fundamentals I), `ECE 20007` (EE Lab), `ECE 26400` (Advanced C Programming), `PHYS 27200` (E&M), `MA 26500` (Linear Algebra).
