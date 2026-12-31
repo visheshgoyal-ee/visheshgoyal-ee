@@ -1,7 +1,7 @@
 # Hi, I'm Vishesh Goyal
 
 **Purdue University — B.S. Electrical Engineering** *(Expected May 2029 · 68 Credits, Accelerated 3-Year Track)*
-**3.70 GPA** (Fall 2026 Semester Honors) · **Purdue Formula SAE Electric (PF26)** · **U.S. Citizen**
+**3.70 GPA** (Fall 2026 Semester Honors) · **Purdue Formula SAE (PF26)** · **U.S. Citizen**
 
 I design, wire, and debug real hardware — from low-voltage EV chassis harnesses and KiCad/ngspice safety circuits to Raspberry Pi closed-loop robotics, precision analog front-ends, reverse-engineered IoT telemetry, and production client PWAs.
 **Targeting Summer 2027 Hardware, Embedded Systems & Industrial Controls Internships.**
@@ -21,7 +21,7 @@ I design, wire, and debug real hardware — from low-voltage EV chassis harnesse
 
 | Repository | Stack | Highlights |
 |---|---|---|
-| [`visheshgoyal-ee.github.io`](https://github.com/visheshgoyal-ee/visheshgoyal-ee.github.io) | HTML, CSS, JS, KiCad | Live engineering portfolio covering Purdue FSAE Electric (PF26) LV harnesses, 5V SCR latch PCB, schematics, and telemetry |
+| [`visheshgoyal-ee.github.io`](https://github.com/visheshgoyal-ee/visheshgoyal-ee.github.io) | HTML, CSS, JS, KiCad | Live engineering portfolio covering Purdue FSAE (PF26) LV harnesses, 5V SCR latch PCB, schematics, and telemetry |
 | [`ev-autonomous-robot`](https://github.com/visheshgoyal-ee/ev-autonomous-robot) | Raspberry Pi, Python, PID | **2nd Place SciOly Nationals:** 3 cm differential-drive micro-robot fusing I²C IMU + 4× dual quadrature encoders (`±5 mm` stop across `7–10 m`, `<12 s` runs) |
 | [`salinity-detector`](https://github.com/visheshgoyal-ee/salinity-detector) | Arduino C++, MCP6002, NAU7802 | **2nd Place State:** `Rev 1.3 → Rev 3.4` ratiometric analog front-end (`PTC`, `Schottky`, `TVS`, `ferrite`, `MCP6002` buffer, `15.9 Hz` RC LPF, Nuvoton `NAU7802` 24-bit ΔΣ I²C ADC at `10 SPS`), nearest `10 ppm` |
 | [`pico-temp-humidity-iot`](https://github.com/visheshgoyal-ee/pico-temp-humidity-iot) | RP2040, C++, Ubuntu Linux | Reverse-engineered LCD hygrometer tapped ratiometrically (`~5.55 s` RC-oscillator phases, `±0.5 °F / ±2.1 %RH` fit) + single-core reverse-biased LED light sensing + Fire HD 10 dashboard |
@@ -30,6 +30,6 @@ I design, wire, and debug real hardware — from low-voltage EV chassis harnesse
 ---
 
 ### Current Focus (Purdue University)
-- **Purdue Formula SAE Electric (PF26):** Concentric-twisted low-voltage chassis wiring harnesses (`Rapid Harness`) and standalone 5V SCR/2N7000 hardware-latched shutdown bench PCB (`KiCad 10`, `ngspice`).
+- **Purdue Formula SAE (PF26):** Concentric-twisted low-voltage chassis wiring harnesses (`Rapid Harness`) and standalone 5V SCR/2N7000 hardware-latched shutdown bench PCB (`KiCad 10`, `ngspice`).
 - **Purdue Solar Racing (PSR):** Modular 3D-printed soldering jigs for solar cell arrays with dogbone connectors (`Onshape` / `Siemens NX`).
 - **Spring 2027 Coursework:** `ECE 20001` (EE Fundamentals I), `ECE 20007` (EE Lab), `ECE 26400` (Advanced C Programming), `PHYS 27200` (E&M), `MA 26500` (Linear Algebra).
