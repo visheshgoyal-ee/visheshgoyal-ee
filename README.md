@@ -31,5 +31,4 @@ I design, wire, and debug real hardware — from KiCad/ngspice fault-latching ci
 
 ### Current Focus (Purdue University)
 - **Purdue Formula SAE (PF26):** Electrical subteam. Designed and simulated a standalone 5V SCR/2N7000 shutdown circuit that latches a fault in hardware until power is cycled (`KiCad 10`, `ngspice`).
-- **Purdue Solar Racing (PSR):** Modular 3D-printed soldering jigs for solar cell arrays with dogbone connectors (`Onshape` / `Siemens NX`).
 - **Spring 2027 Coursework:** `ECE 20001` (EE Fundamentals I), `ECE 20007` (EE Lab), `ECE 26400` (Advanced C Programming), `PHYS 27200` (E&M), `MA 26500` (Linear Algebra).
